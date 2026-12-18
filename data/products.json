@@ -1,0 +1,235 @@
+[
+  {
+    "id": "vanilla-classic",
+    "name": "Madagascan Vanilla",
+    "category": "classic",
+    "description": "Smooth, creamy vanilla-style fudge with a gentle sweetness.",
+    "ingredients": [
+      "Sugar",
+      "Glucose syrup",
+      "Sweetened condensed milk (MILK)",
+      "Butter (MILK)",
+      "Natural vanilla flavouring"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "may_contain": [
+      "Peanuts",
+      "Tree nuts",
+      "Soya"
+    ],
+    "storage_instructions": "Store in a cool, dry place. Keep away from direct sunlight. Once opened, store in an airtight container.",    
+    "currency": "GBP",
+    "image": "/images/vanilla-classic.webp",
+    "variants": [
+      {
+        "id": "vanilla-classic-200g",
+        "sku": "FF-VAN-200",
+        "weight": 200,
+        "price": 4.50
+      },
+      {
+        "id": "vanilla-classic-400g",
+        "sku": "FF-VAN-400",
+        "weight": 400,
+        "price": 8.25
+      }
+    ]
+  },
+  {
+    "id": "double-chocolate",
+    "name": "Double Chocolate",
+    "category": "chocolate",
+    "description": "Rich cocoa-style fudge for serious chocolate fans.",
+    "ingredients": [
+      "Sugar",
+      "Glucose syrup",
+      "Sweetened condensed milk (MILK)",
+      "Butter (MILK)",
+      "Dark chocolate (sugar, cocoa mass, cocoa butter, emulsifier (SOYA lecithin))", 
+      "Cocoa powder"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "may_contain": [
+      "Peanuts",
+      "Tree nuts"
+    ],
+    "storage_instructions": "Store in a cool, dry place. Keep away from direct sunlight. Once opened, store in an airtight container.",    
+    "currency": "GBP",
+    "image": "/images/double-chocolate.webp",
+    "variants": [
+      {
+        "id": "double-chocolate-200g",
+        "sku": "FF-DOC-200",
+        "weight": 200,
+        "price": 4.95
+      },
+      {
+        "id": "double-chocolate-400g",
+        "sku": "FF-DOC-400",
+        "weight": 400,
+        "price": 8.25
+      }
+    ]
+  },
+  {
+    "id": "salted-caramel",
+    "name": "Salted Caramel",
+    "category": "classic",
+    "description": "Buttery caramel-style fudge with a hint of sea salt.",
+    "ingredients": [
+      "Sugar",
+      "Glucose syrup",
+      "Sweetened condensed milk (MILK)",
+      "Butter (MILK)",
+      "caramel flavouring", 
+      "sea salt"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "may_contain": [
+      "Peanuts",
+      "Tree nuts",
+      "Soya"
+    ],
+    "storage_instructions": "Store in a cool, dry place. Keep away from direct sunlight. Once opened, store in an airtight container.",
+    "currency": "GBP",
+    "image": "/images/salted-caramel.webp",
+    "variants": [
+      {
+        "id": "salted-caramel-200g",
+        "sku": "FF-SCA-200",
+        "weight": 200,
+        "price": 4.75
+      },
+      {
+        "id": "salted-caramel-400g",
+        "sku": "FF-SCA-400",
+        "weight": 400,
+        "price": 8.25
+      }
+    ]
+  },
+  {
+    "id": "raspberry-ripple",
+    "name": "Raspberry Ripple",
+    "category": "fruit",
+    "description": "A fruity raspberry-style swirl through creamy fudge.",
+    "ingredients": [
+      "Sugar",
+      "Glucose syrup",
+      "Sweetened condensed milk (MILK)",
+      "Butter (MILK)",
+      "Raspberry purée", 
+      "Natural flavouring"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "may_contain": [
+      "Peanuts",
+      "Tree nuts",
+      "Soya"
+    ],
+    "storage_instructions": "Store in a cool, dry place. Keep away from direct sunlight. Once opened, store in an airtight container.",    
+    "currency": "GBP",
+    "image": "/images/raspberry-ripple.webp",
+    "variants": [
+      {
+        "id": "raspberry-ripple-200g",
+        "sku": "FF-RAR-200",
+        "weight": 200,
+        "price": 4.85
+      },
+      {
+        "id": "raspberry-ripple-400g",
+        "sku": "FF-RAR-400",
+        "weight": 400,
+        "price": 8.25
+      }
+    ]
+  },
+  {
+    "id": "mint-chocolate",
+    "name": "Mint Chocolate",
+    "category": "chocolate",
+    "description": "Cool mint-style flavour paired with dark cocoa notes.",
+    "ingredients": [
+      "Sugar",
+      "Glucose syrup",
+      "Sweetened condensed milk (MILK)",
+      "Butter (MILK)",
+      "Dark chocolate (sugar, cocoa mass, cocoa butter, emulsifier (SOYA lecithin))", 
+      "natural mint flavouring"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "may_contain": [
+      "Peanuts",
+      "Tree nuts",
+      "Soya"
+    ],
+    "storage_instructions": "Store in a cool, dry place. Keep away from direct sunlight. Once opened, store in an airtight container.",
+    "currency": "GBP",
+    "image": "/images/mint-chocolate.webp",
+    "variants": [
+      {
+        "id": "mint-chocolate-200g",
+        "sku": "FF-MCH-200",
+        "weight": 200,
+        "price": 4.95
+      },
+      {
+        "id": "mint-chocolate-400g",
+        "sku": "FF-MCH-400",
+        "weight": 400,
+        "price": 8.25
+      }
+    ]
+  },
+  {
+    "id": "lemon-zest",
+    "name": "Lemon Zest",
+    "category": "fruit",
+    "description": "Bright citrus-style fudge with a creamy finish.",
+    "ingredients": [
+      "Sugar",
+      "Glucose syrup",
+      "Sweetened condensed milk (MILK)",
+      "Butter (MILK)",
+      "Lemon oil", 
+      "lemon zest", 
+      "natural flavouring"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "may_contain": [
+      "Peanuts",
+      "Tree nuts",
+      "Soya"
+    ],
+    "storage_instructions": "Store in a cool, dry place. Keep away from direct sunlight. Once opened, store in an airtight container.",    
+    "currency": "GBP",
+    "image": "/images/lemon-zest.webp",
+    "variants": [
+      {
+        "id": "lemon-zest-200g",
+        "sku": "FF-LEZ-200",
+        "weight": 200,
+        "price": 4.65
+      },
+      {
+        "id": "lemon-zest-400g",
+        "sku": "FF-LEZ-400",
+        "weight": 400,
+        "price": 8.25
+      }
+    ]
+  }
+]
